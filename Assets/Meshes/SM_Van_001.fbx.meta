@@ -3,7 +3,12 @@ guid: b2ca07cccd7386b44b30d1df6ee3d86e
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Anglais_Camion_Anglais_Camion_Anglais_Camion_M_VAN_001
+    second: {fileID: 2100000, guid: 175a05d613aa4c44d93e3ff561727ab4, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -10,7 +10,7 @@ ModelImporter:
       name: standardSurface3
     second: {fileID: 2100000, guid: bba053975b5a899419318d9eba2361f9, type: 2}
   materials:
-    materialImportMode: 2
+    materialImportMode: 1
     materialName: 0
     materialSearch: 1
     materialLocation: 1
